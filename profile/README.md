@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StarXSpace/.github/main/brand/exports/StarX-wordmark-on-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StarXSpace/.github/main/brand/exports/StarX-wordmark-on-light.png">
-    <img src="https://raw.githubusercontent.com/StarXSpace/.github/main/brand/exports/StarX-wordmark-navy.png" width="360" alt="StarX">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StarX-Space/.github/main/brand/exports/StarX-wordmark-on-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StarX-Space/.github/main/brand/exports/StarX-wordmark-on-light.png">
+    <img src="https://raw.githubusercontent.com/StarX-Space/.github/main/brand/exports/StarX-wordmark-navy.png" width="360" alt="StarX">
   </picture>
 </p>
 
 <p align="center"><strong>Open-source software for satellite mission operations.</strong></p>
 
-<p align="center"><a href="#中文介绍">中文介绍</a> · <a href="https://github.com/StarXSpace/.github/tree/main/brand">Brand assets / 标志下载</a></p>
+<p align="center"><a href="#中文介绍">中文介绍</a> · <a href="https://github.com/StarX-Space/.github/tree/main/brand">Brand assets / 标志下载</a></p>
 
 A satellite passes overhead in minutes. Understanding what happened during that pass can mean piecing together an orbit plot, spacecraft telemetry, and logs from a ground station. We want mission teams to be able to open one workspace, follow the pass, and share what they found.
 
