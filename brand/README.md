@@ -1,5 +1,10 @@
 # StarX brand assets
 
+| X · 独立图标 | StarX · 横排字标 |
+| :---: | :---: |
+| <img src="exports/StarX-icon-navy.png" alt="StarX symbol" width="112"> | <img src="exports/StarX-wordmark-navy.png" alt="StarX wordmark" width="339"> |
+| [Avatar PNG · 头像](https://raw.githubusercontent.com/StarX-Space/.github/main/brand/exports/StarX-icon-navy.png) | [Wordmark PNG · 横标](https://raw.githubusercontent.com/StarX-Space/.github/main/brand/exports/StarX-wordmark-navy.png) |
+
 Use the standalone **X** as an avatar and the full **StarX** wordmark for headers. The last letter already includes the symbol. Use `on-dark` on dark backgrounds and `on-light` on light backgrounds. Both are transparent. The `navy` version includes a solid background.
 
 ## StarX 标志使用指南
